@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mobile Legend Cup Festival</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div><p class="eyebrow">LIVE TOURNAMENT BRACKET</p><h1 id="title">MOBILE LEGEND CUP FESTIVAL</h1><p class="sub">26–27 Agustus 2026 · Format knockout</p></div><button id="adminButton">Admin login</button></header>
+  <main>
+    <section class="notice"><span class="pulse"></span><span id="status">Memuat pembaruan pertandingan…</span></section>
+    <section><div class="section-head"><h2>Bagan pertandingan</h2><p>Hari 1: BO1 · Hari 2: BO3</p></div><div id="bracket" class="bracket"></div></section>
+    <section><div class="section-head"><h2>Jadwal & hasil</h2><p>Jadwal dapat diperbarui oleh admin.</p></div><div id="schedule" class="schedule"></div></section>
+  </main>
+  <footer>Mobile Legend Cup Festival · Tampilan publik hanya untuk melihat hasil pertandingan.</footer>
+  <dialog id="loginDialog"><form id="loginForm" method="dialog"><button class="close" value="cancel" aria-label="Tutup">×</button><p class="eyebrow">AKSES PENGELOLA</p><h2>Login admin</h2><label>Password admin<input id="password" type="password" required autocomplete="current-password"></label><p id="loginError" class="error"></p><button class="primary">Masuk</button></form></dialog>
+  <dialog id="adminDialog"><div class="admin-wrap"><button id="closeAdmin" class="close" aria-label="Tutup">×</button><p class="eyebrow">DASHBOARD PENGELOLA</p><h2>Perbarui bracket</h2><p class="muted">Perubahan akan tampil di halaman publik setelah disimpan.</p><form id="adminForm"><h3>Nama tim</h3><div id="teamInputs" class="team-inputs"></div><h3>Skor dan pemenang</h3><div id="matchInputs" class="match-inputs"></div><button class="primary" type="submit">Simpan pembaruan</button><p id="saveMessage" class="saved"></p></form></div></dialog>
+  <script src="app.js"></script>
+</body></html>

@@ -1,0 +1,25 @@
+{
+  "title": "MOBILE LEGEND CUP FESTIVAL 17-AN CBA",
+  "teams": {
+    "A":"Tim A","B":"Tim B","C":"Tim C","D":"Tim D","E":"Tim E","F":"Tim F","G":"Tim G","H":"Tim H","I":"Tim I","J":"Tim J","K":"Tim K","L":"Tim L","M":"Tim M","N":"Tim N","O":"Tim O","P":"Tim P","Q":"Tim Q","R":"Tim R"
+  },
+  "matches": {
+    "1":{"left":"H","right":"I","stage":"Pendahuluan","date":"26/08/2026","time":"17.30–18.30","format":"BO1","winner":null,"scores":[0,0]},
+    "2":{"left":"Q","right":"R","stage":"Pendahuluan","date":"26/08/2026","time":"17.30–18.30","format":"BO1","winner":null,"scores":[0,0]},
+    "3":{"left":"A","right":"B","stage":"16 Besar","date":"26/08/2026","time":"17.30–18.30","format":"BO1","winner":null,"scores":[0,0]},
+    "4":{"left":"C","right":"D","stage":"16 Besar","date":"26/08/2026","time":"17.30–18.30","format":"BO1","winner":null,"scores":[0,0]},
+    "5":{"left":"E","right":"F","stage":"16 Besar","date":"26/08/2026","time":"18.30–19.30","format":"BO1","winner":null,"scores":[0,0]},
+    "6":{"left":"G","right":"W1","stage":"16 Besar","date":"26/08/2026","time":"18.30–19.30","format":"BO1","winner":null,"scores":[0,0]},
+    "7":{"left":"J","right":"K","stage":"16 Besar","date":"26/08/2026","time":"18.30–19.30","format":"BO1","winner":null,"scores":[0,0]},
+    "8":{"left":"L","right":"M","stage":"16 Besar","date":"26/08/2026","time":"18.30–19.30","format":"BO1","winner":null,"scores":[0,0]},
+    "9":{"left":"N","right":"O","stage":"16 Besar","date":"26/08/2026","time":"19.30–20.30","format":"BO1","winner":null,"scores":[0,0]},
+    "10":{"left":"P","right":"W2","stage":"16 Besar","date":"26/08/2026","time":"19.30–20.30","format":"BO1","winner":null,"scores":[0,0]},
+    "11":{"left":"W3","right":"W4","stage":"Quarter-final","date":"27/08/2026","time":"17.30–19.00","format":"BO3","winner":null,"scores":[0,0]},
+    "12":{"left":"W5","right":"W6","stage":"Quarter-final","date":"27/08/2026","time":"17.30–19.00","format":"BO3","winner":null,"scores":[0,0]},
+    "13":{"left":"W7","right":"W8","stage":"Quarter-final","date":"27/08/2026","time":"17.30–19.00","format":"BO3","winner":null,"scores":[0,0]},
+    "14":{"left":"W9","right":"W10","stage":"Quarter-final","date":"27/08/2026","time":"17.30–19.00","format":"BO3","winner":null,"scores":[0,0]},
+    "15":{"left":"W11","right":"W12","stage":"Semi-final","date":"27/08/2026","time":"19.00–20.30","format":"BO3","winner":null,"scores":[0,0]},
+    "16":{"left":"W13","right":"W14","stage":"Semi-final","date":"27/08/2026","time":"19.00–20.30","format":"BO3","winner":null,"scores":[0,0]},
+    "17":{"left":"W15","right":"W16","stage":"Grand Final","date":"27/08/2026","time":"20.30–22.00","format":"BO3","winner":null,"scores":[0,0]}
+  }
+}
